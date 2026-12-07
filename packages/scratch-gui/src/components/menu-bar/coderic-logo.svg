@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 118 36" role="img" aria-label="Code com Eric">
+  <!-- [Code com Eric] Logo do editor no lugar do logo do Scratch (marca da
+       Scratch Foundation). "Code" e "Eric" em blocos de encaixe, como os de
+       programação, ligados por uma peça amarela com "com" — nas cores do logo
+       do Code com Eric. A barra do editor mostra o logo com ~22 px de altura:
+       por isso as letras são grandes e o "com" tem fundo próprio. -->
+  <defs>
+    <style>
+      .t { font-family: 'Fredoka', 'Baloo 2', 'Arial Rounded MT Bold', 'Trebuchet MS', 'Helvetica Neue', Arial, sans-serif; font-weight: 700; text-anchor: middle; }
+      .palavra { font-size: 19px; fill: #fff; paint-order: stroke; stroke: #0c254a; stroke-width: 2.6px; stroke-linejoin: round; }
+      .com { font-size: 12px; fill: #0c254a; }
+    </style>
+  </defs>
+
+  <!-- Bloco "Code": encaixe no topo e aba embaixo, como um bloco empilhável. -->
+  <path d="M5 3 H10 L13 6 H20 L23 3 H45 Q49 3 49 7 V27 Q49 31 45 31 H23 L20 34 H13 L10 31 H5 Q1 31 1 27 V7 Q1 3 5 3 Z"
+        fill="#00a0f8" stroke="#0c254a" stroke-width="2" stroke-linejoin="round"/>
+  <text class="t palavra" x="25" y="24">Code</text>
+
+  <!-- Peça "com", ligando os dois blocos. -->
+  <rect x="46" y="10" width="26" height="15" rx="7.5" fill="#facc21" stroke="#0c254a" stroke-width="2"/>
+  <text class="t com" x="59" y="21.5">com</text>
+
+  <!-- Bloco "Eric". -->
+  <path d="M73 3 H78 L81 6 H88 L91 3 H113 Q117 3 117 7 V27 Q117 31 113 31 H91 L88 34 H81 L78 31 H73 Q69 31 69 27 V7 Q69 3 73 3 Z"
+        fill="#41cf7c" stroke="#0c254a" stroke-width="2" stroke-linejoin="round"/>
+  <text class="t palavra" x="93" y="24">Eric</text>
+</svg>

@@ -15,7 +15,8 @@ import largeStageIcon from './icon--large-stage.svg';
 import smallStageIcon from './icon--small-stage.svg';
 import unFullScreenIcon from './icon--unfullscreen.svg';
 
-import scratchLogo from '../menu-bar/scratch-logo.svg';
+// [Code com Eric] Mesmo logo do menu: ver menu-bar.jsx.
+import scratchLogo from '../menu-bar/coderic-logo.svg';
 import styles from './stage-header.css';
 import {storeProjectThumbnail} from '../../lib/store-project-thumbnail.js';
 import dataURItoBlob from '../../lib/data-uri-to-blob.js';
@@ -217,7 +218,7 @@ const StageHeaderComponent = function (props) {
                     data-focusable
                 >
                     <img
-                        alt="Scratch"
+                        alt="Code com Eric"
                         src={scratchLogo}
                     />
                 </a>

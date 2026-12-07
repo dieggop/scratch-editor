@@ -64,12 +64,16 @@ import remixIcon from './icon--remix.svg';
 import dropdownCaret from './dropdown-caret.svg';
 import debugIcon from '../debug-modal/icons/icon--debug.svg';
 
-import scratchLogo from './scratch-logo.svg';
-import scratchLogoAndroid from './scratch-logo-android.svg';
-import ninetiesLogo from './nineties_logo.svg';
-import catLogo from './cat_logo.svg';
-import prehistoricLogo from './prehistoric-logo.svg';
-import oldtimeyLogo from './oldtimey-logo.svg';
+// [Code com Eric] O logo e o Gato do Scratch são marcas da Scratch Foundation
+// e não podem promover produto derivado sem permissão (TRADEMARK). Todas as
+// variações (Android e os "modos de viagem no tempo", um deles o Gato) usam o
+// logo do Code com Eric.
+import scratchLogo from './coderic-logo.svg';
+const scratchLogoAndroid = scratchLogo;
+const ninetiesLogo = scratchLogo;
+const catLogo = scratchLogo;
+const prehistoricLogo = scratchLogo;
+const oldtimeyLogo = scratchLogo;
 
 import sharedMessages from '../../lib/shared-messages';
 
@@ -334,7 +338,7 @@ class MenuBar extends React.Component {
                         >
                             <img
                                 id="logo_img"
-                                alt="Scratch"
+                                alt="Code com Eric"
                                 className={classNames(styles.scratchLogo, {
                                     [styles.clickable]: typeof this.props.onClickLogo !== 'undefined'
                                 })}

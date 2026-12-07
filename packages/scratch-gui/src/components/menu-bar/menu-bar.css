@@ -43,7 +43,9 @@
     opacity: 0;
 }
 .scratch-logo {
-    height:  1.6rem;
+    /* [Code com Eric] 2.25rem (era 1.6rem): o logo Code com Eric tem texto
+       e fica ilegível na altura do logo original. Cabe na barra de 3rem. */
+    height:  2.25rem;
     vertical-align: middle;
 }
 
